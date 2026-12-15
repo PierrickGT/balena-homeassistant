@@ -43,7 +43,7 @@ services:
       REQUIRE_AUTH_KEY: true
 
   netdata:
-    image: netdata/netdata:latest@sha256:ac8acc8411a0a6b878c32a70844670c731d57ca49b6ac71f69c67a66679d7d60
+    image: netdata/netdata:latest@sha256:9169bc4649ccb8d7292c74de7272eaa3f30298234886feb8f1c4726cf732a5b0
     privileged: true
     network_mode: host
     cap_add:
