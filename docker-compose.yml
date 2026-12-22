@@ -2,7 +2,7 @@ version: "2.1"
 
 services:
   adguard:
-    image: adguard/adguardhome:latest@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152
+    image: adguard/adguardhome:latest@sha256:3b4649c9b1488ba0f4aca57c9a054bf70af1d712d34accd061c7d6fb7e450eb5
     network_mode: host
     privileged: true
     volumes:
@@ -43,7 +43,7 @@ services:
       REQUIRE_AUTH_KEY: true
 
   netdata:
-    image: netdata/netdata:latest@sha256:770deb97224dbf140931cd4c1327211f53bfa248ac6a591d663e705f805c6564
+    image: netdata/netdata:latest@sha256:4f965c8fb323e6815f4a7bbf847cf86d27ae2089feb9f0c6658b732c5990bebb
     privileged: true
     network_mode: host
     cap_add:
